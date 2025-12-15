@@ -1,0 +1,25 @@
+.container {
+  padding: 2rem;
+}
+
+.order-card {
+  border: none;
+  border-radius: 10px;
+}
+
+.order-header {
+  border-radius: 10px 10px 0 0;
+}
+
+.order-actions .form-select {
+  width: 150px;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+.order-total {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
